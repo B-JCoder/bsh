@@ -68,5 +68,13 @@
     "postcss": "^8",
     "tailwindcss": "^3.4.17",
     "typescript": "^5"
-  }
+  },
+  "description": "This is a comprehensive digital agency website built with Next.js, React, and Tailwind CSS. It includes various features such as product listings, shopping cart, checkout process, and product comparison.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
